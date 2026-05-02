@@ -1,0 +1,14 @@
+# Local environment
+.env
+
+# Node deps
+node_modules/
+**/node_modules/
+
+# Build artifacts
+**/dist/
+*.tsbuildinfo
+.coverage/
+
+# Local databases
+*.db

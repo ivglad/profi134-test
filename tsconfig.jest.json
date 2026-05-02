@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "types": ["node", "jest"],
+    "isolatedModules": true,
+    "declaration": false,
+    "declarationMap": false,
+    "sourceMap": true,
+    "outDir": "./.tmp/jest"
+  },
+  "include": [
+    "services/**/src/**/*.ts",
+    "services/**/test/**/*.ts"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./services/producer/tsconfig.json" },
+    { "path": "./services/consumer/tsconfig.json" },
+    { "path": "./services/telegram-notifier/tsconfig.json" }
+  ]
+}
